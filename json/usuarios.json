@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "Sashi Martinez",
+    "email": "sashi@gmail.com",
+    "activo": true
+  },
+  {
+    "nombre": "Tita Martinez",
+    "email": "tita@gmail.com",
+    "activo": true
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Crear endpoints",
+    "descripcion": "Implementar API REST para usuarios",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Diseñar base de datos",
+    "descripcion": "Modelo relacional del sistema",
+    "estado": "EN_PROCESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]

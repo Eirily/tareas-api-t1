@@ -5,13 +5,15 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
-import lombok.AllArgsConstructor;
-import lombok.Data;
+import lombok.Getter;
+import lombok.Setter;
 import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
 
 @Entity
 @Table(name = "tareas")
-@Data
+@Getter
+@Setter
 @NoArgsConstructor
 @AllArgsConstructor
 public class Tarea {
@@ -28,13 +30,13 @@ public class Tarea {
     @Column(columnDefinition = "TEXT")
     private String descripcion;
 
-    @NotBlank(message = "El estado es obligatorio")
-    @Column(nullable = false)
-    private String estado;
-
     @NotBlank(message = "La prioridad es obligatoria")
     @Column(nullable = false)
     private String prioridad;
+
+    @NotBlank(message = "El estado es obligatorio")
+    @Column(nullable = false)
+    private String estado;
 
     @NotNull(message = "El proyecto es obligatorio")
     @ManyToOne

@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Sistema de Ventas",
+    "descripcion": "Proyecto de automatización de ventas",
+    "fechaInicio": "2025-01-10",
+    "fechaFin": "2025-04-10",
+    "usuarioId": 1
+  },
+  {
+    "nombre": "Inventario",
+    "descripcion": "Control de stocks",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-06-15",
+    "usuarioId": 2
+  }
+]
